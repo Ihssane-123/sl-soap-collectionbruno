@@ -1,0 +1,28 @@
+info:
+  name: Prestation
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: http://localhost:8081/api/iscCataloguePrestation
+  body:
+    type: json
+    data: |+
+      
+      {
+        
+        "user": "mulesoft",
+        "refCataloguePrestation": "12345",
+        "refLogement": "L001",
+        "refUsager": "U123456",
+        "codeSociete": "FR01"
+      }
+
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

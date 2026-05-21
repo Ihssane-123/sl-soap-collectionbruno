@@ -1,0 +1,30 @@
+info:
+  name: genererRUM
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: http://localhost:8081/api/iscReleve/search
+  body:
+    type: json
+    data: |+
+      
+
+      {
+        "user": "mulesoft",
+        "searchReleve": {
+          "refLogement": "LOG123",
+          "refUsager": "USR456"
+        },
+        "numPage": 1,
+        "codeSociete": "ABC"
+      }
+
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

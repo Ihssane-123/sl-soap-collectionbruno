@@ -1,0 +1,28 @@
+info:
+  name: createIntervention
+  type: http
+  seq: 2
+
+http:
+  method: POST
+  url: http://localhost:8081/api/iscIntervention/createIntervention
+  body:
+    type: json
+    data: |+
+      
+
+      {
+        "user": "mulesoft",
+        "refLogement": "L001",
+        "refUsager": "U123",
+        "codeArticle": "ART01",
+        "codeSociete": "FR01"
+      }
+
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

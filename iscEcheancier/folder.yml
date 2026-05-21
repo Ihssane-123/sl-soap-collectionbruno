@@ -1,0 +1,7 @@
+info:
+  name: iscEcheancier
+  type: folder
+  seq: 4
+
+request:
+  auth: inherit

@@ -1,0 +1,30 @@
+info:
+  name: modifEcheancier
+  type: http
+  seq: 2
+
+http:
+  method: POST
+  url: http://localhost:8081/api/iscEcheancier/update
+  body:
+    type: json
+    data: |+
+      
+      {
+        "user": "mulesoft",
+        "modEcheancier": {
+          "refUsager": "U123456",
+          "montant": 150.5
+        },
+        "codeSociete": "FR01"
+      }
+
+
+
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

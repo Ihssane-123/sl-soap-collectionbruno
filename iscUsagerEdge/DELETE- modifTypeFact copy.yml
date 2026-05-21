@@ -1,0 +1,18 @@
+info:
+  name: DELETE/ modifTypeFact copy
+  type: http
+  seq: 7
+
+http:
+  method: DELETE
+  url: http://localhost:8081/api/iscUsagerEdge/REF123/type-fact
+  body:
+    type: json
+    data: "\n\n\n"
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

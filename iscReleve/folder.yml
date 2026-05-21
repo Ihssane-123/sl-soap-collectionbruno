@@ -1,0 +1,7 @@
+info:
+  name: iscReleve
+  type: folder
+  seq: 8
+
+request:
+  auth: inherit

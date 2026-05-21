@@ -1,0 +1,7 @@
+info:
+  name: iscAutoReleve
+  type: folder
+  seq: 13
+
+request:
+  auth: inherit

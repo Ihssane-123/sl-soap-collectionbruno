@@ -1,0 +1,26 @@
+info:
+  name: PATCH/ modifUsager
+  type: http
+  seq: 3
+
+http:
+  method: PATCH
+  url: http://localhost:8081/api/iscUsagerEdge/REF123
+  body:
+    type: json
+    data: |
+      {
+        "livre": {
+          "designation": "C",
+          "raisonSociale": "B",
+          "email": "a@b.com"
+        },
+        "payeur": {}
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

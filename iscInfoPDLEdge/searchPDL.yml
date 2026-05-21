@@ -1,0 +1,31 @@
+info:
+  name: searchPDL
+  type: http
+  seq: 2
+
+http:
+  method: POST
+  url: http://localhost:8081/api/iscInfoPDLEdge/searchPDL
+  body:
+    type: json
+    data: |+
+      
+      {
+        "user": "mulesoft",
+        "codeSociete": "FR01",
+        "cdePostal": "75001",
+        "refSite": "SITE01",
+        "commune": "Paris",
+        "adresse1": "10 rue test",
+        "numSerie": "SER123",
+        "numPage": 1,
+        "refBailleur": "B01"
+      }
+
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

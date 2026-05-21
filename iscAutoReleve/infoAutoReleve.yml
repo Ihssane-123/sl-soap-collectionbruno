@@ -1,0 +1,38 @@
+info:
+  name: infoAutoReleve
+  type: http
+  seq: 1
+
+http:
+  method: PATCH
+  url: http://localhost:8081/api/iscAutoReleve/majAutoReleve
+  body:
+    type: json
+    data: |+
+      
+
+
+      {
+        "user": "mulesoft",
+        "codeClient": "C001",
+        "releve": {
+          "dateReleve": "2026-05-21",
+          "refLogement": "L001",
+          "index": 1234,
+          "flag": 1,
+          "idReleve": 1
+        },
+        "source": 4,
+        "codeSociete": "FR01"
+      }
+
+
+
+
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

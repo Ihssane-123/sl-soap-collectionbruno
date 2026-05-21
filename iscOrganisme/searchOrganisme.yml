@@ -1,0 +1,31 @@
+info:
+  name: searchOrganisme
+  type: http
+  seq: 2
+
+http:
+  method: POST
+  url: http://localhost:8081/api/iscOrganisme/searchOrganisme
+  body:
+    type: json
+    data: |+
+      
+      {
+        "user": "mulesoft",
+        "refOrg": "ORG001",
+        "nom": "ORG TEST",
+        "cdePostal": "75001",
+        "commune": "Paris",
+        "adresse1": "10 rue test",
+        "codeSociete": "FR01",
+        "numPage": 1
+      }
+
+
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

@@ -1,0 +1,27 @@
+info:
+  name: majAutoReleve
+  type: http
+  seq: 2
+
+http:
+  method: POST
+  url: http://localhost:8081/api/iscInfoPDLEdge/searchPDL
+  body:
+    type: json
+    data: |+
+      
+
+      {
+        "user": "mulesoft",
+        "codeSociete": "FR01",
+        "cdePostal": "75001",
+        "commune": "Paris"
+      }
+
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

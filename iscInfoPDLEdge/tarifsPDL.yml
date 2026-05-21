@@ -1,0 +1,28 @@
+info:
+  name: tarifsPDL
+  type: http
+  seq: 3
+
+http:
+  method: POST
+  url: http://localhost:8081/api/iscInfoPDLEdge/tarifsPDL
+  body:
+    type: json
+    data: |
+      
+
+
+      { "user": "mulesoft",
+        "refLogement": "L001",
+        "cae": 1,
+        "natureClient": "PARTICULIER",
+        "codeSociete": "FR01",
+        "trancheContractuelle": "B1"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

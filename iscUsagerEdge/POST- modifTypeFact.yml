@@ -1,0 +1,28 @@
+info:
+  name: POST/ modifTypeFact
+  type: http
+  seq: 6
+
+http:
+  method: PATCH
+  url: http://localhost:8081/api/iscUsagerEdge/REF123/type-fact
+  body:
+    type: json
+    data: |+
+      
+
+      {
+        "typeFact": "AE",
+        "termePaiement": "30",
+        "modePaiement": "PRELEVEMENT",
+        "codeSociete": "ABC"
+      }
+
+
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

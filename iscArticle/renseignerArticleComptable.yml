@@ -1,0 +1,80 @@
+info:
+  name: renseignerArticleComptable
+  type: http
+  seq: 3
+
+http:
+  method: POST
+  url: http://localhost:8081/api/iscArticlePiece/renseignerArticleComptable
+  body:
+    type: json
+    data: |-
+      {
+        "user": "mulesoft",
+        "idFacture": 25,
+        "montantHT": 100.0,
+        "montantTTC": 120.0,
+        "montantTVA": 20.0,
+
+        "blocTermeFixe": [
+          {
+            "commentaire": "Abonnement",
+            "ordre": 1,
+            "date_debut": "2024-01-01",
+            "date_fin": "2024-12-31",
+            "montantHT": 50.0
+          }
+        ],
+
+        "blocConsommation": [
+          {
+            "commentaire": "Consommation eau",
+            "ordre": 1,
+            "date_debut": "2024-01-01",
+            "date_fin": "2024-06-30",
+            "qte": 100,
+            "pxUniHT": 0.5,
+            "montantHT": 50.0
+          }
+        ],
+
+        "blocTaxe": [
+          {
+            "commentaire": "TVA",
+            "ordre": 1,
+            "date_debut": "2024-01-01",
+            "date_fin": "2024-12-31",
+            "qte": 1,
+            "pxUniHT": 20.0,
+            "montantHT": 20.0,
+            "codeArticle": "TVA20",
+            "type_tva": "STANDARD"
+          }
+        ],
+
+        "blocPrestationsServices": [
+          {
+            "commentaire": "Service",
+            "codeArticle": "SERV01",
+            "ordre": 1,
+            "date_debut": "2024-01-01",
+            "date_fin": "2024-12-31",
+            "type_tva": "STANDARD",
+            "montantHT": 30.0
+          }
+        ],
+
+        "blocCommentaires": {
+          "commentaire": "Facture test",
+          "commentaireFacture": "OK"
+        },
+
+        "codeSociete": "FR01"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

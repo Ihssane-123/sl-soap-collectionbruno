@@ -1,0 +1,26 @@
+info:
+  name: POST/ createUsager
+  type: http
+  seq: 4
+
+http:
+  method: POST
+  url: http://localhost:8081/api/iscUsagerEdge
+  body:
+    type: json
+    data: |
+      {
+        "refLogement": "LOG123",
+        "livre": {
+          "designation": "A",
+          "raisonSociale": "TEST"
+        },
+        "payeur": {}
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
